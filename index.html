@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+    <script src="./jsfunction.js"></script>
+
+</head>
+<body>
+    <table id="calcu">
+
+        <tr> 
+            <td colspan="3"><input type="text" id="result" > </td>
+            <td> <input type="button" value="C" onclick="clr()"> </td>
+        </tr>
+
+        <tr>
+            <td> <input type="button" value="1" onclick="disp('1')" onkeydown="myfunction(event)"></td>
+        <td><input type="button" value="2" onclick="disp('2')" onkeydown="myfunction(event)"></td>
+        <td> <input type="button" value="3" onclick="disp('3')" onkeydown="myfunction(event)"></td>
+        <td><input type="button" value="+" onclick="disp('+')" onkeydown="myfunction(event)"></td>
+        </tr>
+
+        <tr>
+        <td>  <input type="button" value="4" onclick="disp('4')" onkeydown="myfunction(event)"></td>
+        <td>  <input type="button" value="5" onclick="disp('5')" onkeydown="myfunction(event)"></td>
+        <td>  <input type="button" value="6" onclick="disp('6')" onkeydown="myfunction(event)"></td>
+        <td>  <input type="button" value="-" onclick="disp('-')" onkeydown="myfunction(event)" ></td>
+        </tr>
+        <tr>
+        <td> <input type="button" value="7" onclick="disp('7')" onkeydown="myfunction(event)"></td>  
+        <td> <input type="button" value="8" onclick="disp('8')" onkeydown="myfunction(event)"></td>  
+        <td> <input type="button" value="9" onclick="disp('9')" onkeydown="myfunction(event)"></td>  
+        <td> <input type="button" value="*" onclick="disp('*')" onkeydown="myfunction(event)"></td>
+        </tr>
+
+        <tr>
+        <td> <input type="button" value="0" onclick="disp('0')" onkeydown="myfunction(event)"></td>
+        <td> <input type="button" value="/" onclick="disp('/')" onkeydown="myfunction(event)"></td>
+        <td> <input type="button" value="%" onclick="disp('%')" onkeydown="myfunction(event)"></td>
+        <td> <input type="button" value="cal" onclick="solve()" ></td>
+        </tr>
+
+    </table>
+</body>
+</html>
